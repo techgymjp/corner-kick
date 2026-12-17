@@ -187,7 +187,7 @@ html, body {
 #langSel {
   position: absolute;
   left: 12px;
-  bottom: 8px;
+  top: 10px;
   z-index: 2;
   display: flex;
   gap: 6px;
@@ -198,22 +198,25 @@ html, body {
   display: none;
 }
 
-#langSel .langBtn {
+#langSel .globe {
+  align-self: center;
+  font-size: 16px;
+}
+
+#langSel select {
   font: inherit;
-  font-size: 13px;
-  padding: 5px 14px;
+  font-size: 14px;
+  padding: 5px 10px;
   border-radius: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(0, 0, 0, 0.55);
   color: #fff;
   cursor: pointer;
 }
 
-#langSel .langBtn.on {
-  background: rgba(255, 225, 77, 0.9);
-  border-color: #ffe14d;
-  color: #222;
-  font-weight: bold;
+#langSel select option {
+  background: #10162e;
+  color: #fff;
 }
 
 #share .sbtn.retry,

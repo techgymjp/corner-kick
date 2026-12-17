@@ -822,7 +822,7 @@
     popup(t('goal'), '#ffe14d', 64);
     popup(t('goal.' + kind), '#ff8a65', 30, 0.2);
     if (corner) popup(t('goal.corner'), '#7dffb0', 24, 0.35);
-    popup('+' + pts, '#9fe8ff', 26, 0.5);
+    popup('\u2066+' + pts + '\u2069', '#9fe8ff', 26, 0.5);
     setMode(a.B, 'celebrate');
     a.ref.mode = 'signal';
     const great = kind === 'head' || kind === 'direct' || corner;
@@ -1232,16 +1232,20 @@
     ctx.textAlign = 'left';
     ctx.font = 'bold 22px sans-serif';
     ctx.fillText(t('hud.play', { n: Math.min(state.index + 1, TOTAL), t: TOTAL }), 24, 40, 270);
-    ctx.font = 'bold 16px sans-serif';
+    // ゴール・ヘディング・連続の行。言語によって長くなるので、枠(幅 266)に収まるまで文字を小さくする
+    const stats = [['hud.goals', state.goals, '#ffe14d'], ['hud.headers', state.headers, '#9fe8ff'], ['hud.streak', state.streak, '#ff8a65']]
+      .map(([key, n, col]) => [t(key, { n }), col]);
+    let fs = 16;
+    const rowW = () => stats.reduce((w, [label], i) => w + ctx.measureText(label).width + (i < stats.length - 1 ? 12 : 0), 0);
+    do { ctx.font = `bold ${fs}px sans-serif`; } while (rowW() > 266 && --fs > 10);
     let hx = 24;
-    for (const [key, n, col] of [['hud.goals', state.goals, '#ffe14d'], ['hud.headers', state.headers, '#9fe8ff'], ['hud.streak', state.streak, '#ff8a65']]) {
-      const label = t(key, { n });
+    for (const [label, col] of stats) {
       ctx.fillStyle = col;
       ctx.fillText(label, hx, 64);
-      hx += Math.max(70, ctx.measureText(label).width + 12);
+      hx += ctx.measureText(label).width + 12;
     }
     ctx.fillStyle = '#ffffff';
-    ctx.fillText(`SCORE ${state.score}`, 24, 86);
+    ctx.fillText(t('hud.score', { s: state.score }), 24, 86, 266);
 
     // スタミナ(選手B のダッシュ)
     if (controllingB()) {
@@ -1527,27 +1531,43 @@
       ['h', 'howto.c'], ['l', 'howto.c1'], ['l', 'howto.c2'],
     ];
     const x = Math.max(36, W / 2 - 440);
+    // アラビア語(右から左)は右端からそろえる
+    const rtl = I18N.rtl;
+    const sx = (px) => (rtl ? W - px : px);
     let y = 122;
     ctx.save();
-    ctx.textAlign = 'left';
-    // 見出しは左寄せ(上の真ん中にある音・ナビのボタンと重ならないように)
+    ctx.direction = rtl ? 'rtl' : 'ltr';
+    ctx.textAlign = 'start';
+    // 見出しは端に寄せる(上の真ん中にある音・ナビのボタンと重ならないように)
     ctx.font = '900 40px sans-serif';
     ctx.lineWidth = 6; ctx.strokeStyle = 'rgba(0,0,0,0.7)';
+    // 見出しは右から左の言語でも左上に置く(右上は音・ナビのボタンに近いため)
+    ctx.textAlign = 'left';
     ctx.strokeText(t('howto.title'), x, 66);
     ctx.fillStyle = '#ffe14d'; ctx.fillText(t('howto.title'), x, 66);
+    ctx.textAlign = 'start';
     for (const [kind, key] of rows) {
-      if (kind === 'h') {
-        y += 8;
-        ctx.font = '900 27px sans-serif';
-        ctx.fillStyle = '#ffcc80';
-      } else {
-        ctx.font = 'bold 23px sans-serif';
-        ctx.fillStyle = '#ffffff';
+      if (kind === 'h') y += 8;
+      ctx.fillStyle = kind === 'h' ? '#ffcc80' : '#ffffff';
+      const text = (kind === 'l' ? '・' : '') + t(key);
+      const maxW = W - x * 2 - 14;
+      // 長い言語は、文字をつぶさずに小さくして収める。小さくしすぎるときは 2 行に分ける
+      let size = kind === 'h' ? 27 : 23;
+      const weight = kind === 'h' ? 900 : 'bold';
+      do { ctx.font = `${weight} ${size}px sans-serif`; } while (ctx.measureText(text).width > maxW && --size > 19);
+      let lines = [text];
+      const words = text.split(' ');
+      if (ctx.measureText(text).width > maxW && words.length > 1) {
+        let cut = 1;
+        while (cut < words.length - 1 && ctx.measureText(words.slice(0, cut + 1).join(' ')).width <= maxW) cut++;
+        lines = [words.slice(0, cut).join(' '), words.slice(cut).join(' ')];
       }
-      ctx.fillText((kind === 'l' ? '・' : '') + t(key), kind === 'l' ? x + 14 : x, y, W - x * 2 - 14);
-      y += kind === 'h' ? 38 : 35;
+      lines.forEach((line, i) => {
+        ctx.fillText(line, sx(kind === 'l' ? x + 14 + (i ? 18 : 0) : x), y, maxW);
+        y += i < lines.length - 1 ? size + 5 : kind === 'h' ? 38 : 35;
+      });
     }
-    if (!isTouch) { ctx.font = '18px sans-serif'; ctx.fillStyle = '#cfd8dc'; ctx.fillText(t('howto.key.keys'), x, y + 4, W - x * 2); }
+    if (!isTouch) { ctx.font = '18px sans-serif'; ctx.fillStyle = '#cfd8dc'; ctx.fillText(t('howto.key.keys'), sx(x), y + 4, W - x * 2); }
     ctx.restore();
   }
 
@@ -1728,7 +1748,7 @@
     ctx.fillStyle = state.nav ? '#222' : '#fff';
     ctx.font = `bold ${Math.round(h * 0.43)}px sans-serif`;
     ctx.textAlign = 'center';
-    ctx.fillText(t('nav.btn', { s: state.nav ? 'ON' : 'OFF' }), x, y + h * 0.16);
+    ctx.fillText(t('nav.btn', { s: t(state.nav ? 'nav.stOn' : 'nav.stOff') }), x, y + h * 0.16, w - 10);
     ctx.restore();
   }
 
@@ -1925,7 +1945,9 @@
 
   // タイトル画面の言語切り替え
   const langEl = document.getElementById('langSel');
-  document.querySelectorAll('[data-lang]').forEach((el) => el.addEventListener('click', () => I18N.setLang(el.dataset.lang)));
+  const langPick = document.getElementById('langPick');
+  for (const [code, name] of I18N.langs) langPick.add(new Option(name, code));
+  langPick.addEventListener('change', () => I18N.setLang(langPick.value));
   for (const ev of ['pointerdown', 'pointerup']) langEl.addEventListener(ev, (e) => e.stopPropagation());
   I18N.onChange(() => { if (!shareEl.hidden) prepareShare(); });
   I18N.apply();

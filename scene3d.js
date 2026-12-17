@@ -320,7 +320,7 @@ window.Scene3D = (() => {
     g.fillStyle = '#ffd54f';
     g.font = 'bold 40px sans-serif';
     g.textAlign = 'center';
-    g.fillText('CORNER KICK!', 256, 52);
+    g.fillText(I18N.t('board.title'), 256, 52, 480);
     g.font = 'bold 34px sans-serif';
     g.fillStyle = '#ffffff';
     g.fillText(I18N.t('hud.play', { n: Math.min(state.index + 1, state.total), t: state.total }), 256, 108, 480);

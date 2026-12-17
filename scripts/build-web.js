@@ -8,7 +8,7 @@ fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
 for (const item of [
   'index.html', 'style.css', 'manifest.json',
-  'game.js', 'scene3d.js', 'sound.js', 'ads.js', 'i18n.js', 'vendor',
+  'game.js', 'scene3d.js', 'sound.js', 'ads.js', 'i18n.js', 'lang', 'vendor',
 ]) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
@@ -21,7 +21,7 @@ if (process.env.APP_BUILD === '1') {
   const rules = [
     ['index.html', /[ \t]*<!-- web-only[\s\S]*?<!-- \/web-only -->\n?/g],
     ['game.js', /[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g],
-    ['i18n.js', /[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g],
+    ...fs.readdirSync(path.join(out, 'lang')).map((f) => [`lang/${f}`, /[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g]),
     ['style.css', /[ \t]*\/\* web-only:start \*\/[\s\S]*?\/\* web-only:end \*\/\n?/g],
   ];
   for (const [rel, re] of rules) {
@@ -35,7 +35,8 @@ if (process.env.APP_BUILD === '1') {
     fs.writeFileSync(file, after);
   }
   // 取り除き忘れがあれば、アプリ用のビルドを止める
-  for (const rel of fs.readdirSync(out).filter((f) => /\.(html|js|css)$/.test(f))) {
+  const files = [...fs.readdirSync(out), ...fs.readdirSync(path.join(out, 'lang')).map((f) => `lang/${f}`)];
+  for (const rel of files.filter((f) => /\.(html|js|css)$/.test(f))) {
     const text = fs.readFileSync(path.join(out, rel), 'utf8');
     if (/play\.google\.com|web-only|storeLink/.test(text)) {
       console.error(`${rel} に Web 版だけの部分が残っています`);

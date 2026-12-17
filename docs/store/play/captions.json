@@ -1,17 +1,167 @@
 {
-"ja-JP":{"base":"ja","title":"コーナーキック：ヘディングで決める3Dサッカー","cap":["コーナーキックに特化した3Dサッカーゲーム","落下地点を選び、長押しでボールの高さを決める","落下地点に一番近い味方に切り替えて走り込む","ヘディングかスライディングでゴール！","1試合10本のコーナー、何点取れる？"]},
-"en-US":{"base":"en","title":"Corner Kick: 3D Soccer Header","cap":["A 3D soccer game all about corner kicks","Pick the landing spot, hold KICK to set the height","Switch to the nearest teammate and run onto the ball","Head it in or slide it home!","10 corners per game — how many can you score?"]},
-"es-419":{"base":"en","title":"Tiro de esquina: Cabezazo 3D","cap":["Un juego de fútbol 3D centrado en los tiros de esquina","Elige dónde cae el balón y mantén KICK para darle altura","Cambia al compañero más cercano y corre hacia el balón","¡Remata de cabeza o barriéndote para marcar!","10 tiros de esquina por partido: ¿cuántos goles harás?"]},
-"pt-BR":{"base":"en","title":"Escanteio: Cabeçada em 3D","cap":["Um jogo de futebol 3D focado em escanteios","Escolha onde a bola cai e segure KICK para subir mais","Troque para o colega mais próximo e corra até a bola","Cabeceie ou dê um carrinho para marcar!","10 escanteios por partida: quantos gols você faz?"]},
-"de-DE":{"base":"en","title":"Eckball: 3D-Kopfball-Fußball","cap":["Ein 3D-Fußballspiel rund um Eckbälle","Landepunkt wählen, KICK halten für mehr Höhe","Wechsle zum nächsten Mitspieler und lauf in den Ball","Per Kopf oder Grätsche ins Tor!","10 Ecken pro Spiel – wie viele Tore schaffst du?"]},
-"fr-FR":{"base":"en","title":"Corner : tête décisive en 3D","cap":["Un jeu de football en 3D consacré aux corners","Choisis le point de chute, maintiens KICK pour la hauteur","Passe au coéquipier le plus proche et fonce sur le ballon","Marque de la tête ou en taclant !","10 corners par match : combien de buts marqueras-tu ?"]},
-"it-IT":{"base":"en","title":"Calcio d'angolo: Gol di testa","cap":["Un gioco di calcio 3D tutto sui calci d'angolo","Scegli dove cade la palla, tieni premuto KICK per alzarla","Passa al compagno più vicino e corri sulla palla","Segna di testa o in scivolata!","10 calci d'angolo a partita: quanti gol farai?"]},
-"ko-KR":{"base":"en","title":"코너킥: 헤딩으로 끝내는 3D 축구","cap":["코너킥에 집중한 3D 축구 게임","낙하 지점을 고르고 KICK을 길게 눌러 높이 조절","가장 가까운 동료로 바꿔 공을 향해 달려라","헤딩이나 슬라이딩으로 골!","한 경기 코너킥 10번, 몇 골 넣을 수 있을까?"]},
-"zh-TW":{"base":"en","title":"角球：頭槌破門的3D足球","cap":["專注於角球的3D足球遊戲","選擇落點，長按KICK決定球的高度","切換到最近的隊友，衝向來球","頭槌或鏟射破門！","每場10次角球，你能進幾球？"]},
-"id":{"base":"en","title":"Tendangan Sudut: Sundulan 3D","cap":["Game sepak bola 3D khusus tendangan sudut","Pilih titik jatuh bola, tahan KICK untuk mengatur tinggi","Pindah ke rekan terdekat dan sambut bolanya","Sundul atau sliding untuk mencetak gol!","10 tendangan sudut per laga, berapa gol yang kamu cetak?"]},
-"ru-RU":{"base":"en","title":"Угловой: Удар головой 3D","cap":["3D-футбол, посвящённый угловым","Выбери точку падения и держи KICK — мяч полетит выше","Переключись на ближайшего партнёра и беги к мячу","Забей головой или в подкате!","10 угловых за игру — сколько голов забьёшь?"]},
-"vi":{"base":"en","title":"Phạt Góc: Đánh Đầu 3D","cap":["Game bóng đá 3D dành riêng cho phạt góc","Chọn điểm rơi, giữ KICK để bóng bay cao hơn","Chuyển sang đồng đội gần nhất và lao vào đón bóng","Đánh đầu hoặc xoạc bóng ghi bàn!","10 quả phạt góc mỗi trận, bạn ghi được bao nhiêu bàn?"]},
-"tr-TR":{"base":"en","title":"Korner: 3D Kafa Golü","cap":["Tamamen kornerlere odaklı bir 3D futbol oyunu","Topun düşeceği yeri seç, KICK'e basılı tutup yükselt","En yakın takım arkadaşına geç ve topa koş","Kafayla ya da kayarak golü at!","Maç başına 10 korner: kaç gol atabilirsin?"]},
-"th":{"base":"en","title":"เตะมุม: โหม่งประตู 3D","cap":["เกมฟุตบอล 3D ที่เน้นลูกเตะมุมโดยเฉพาะ","เลือกจุดตกของบอล กด KICK ค้างไว้เพื่อเพิ่มความสูง","สลับไปยังเพื่อนร่วมทีมที่ใกล้ที่สุดแล้ววิ่งเข้าหาบอล","โหม่งหรือสไลด์ยิงเข้าประตู!","เตะมุม 10 ครั้งต่อเกม คุณจะยิงได้กี่ประตู?"]},
-"ar":{"base":"en","title":"ركنية: ضربة رأس ثلاثية الأبعاد","cap":["لعبة كرة قدم ثلاثية الأبعاد مخصصة للركنيات","اختر مكان سقوط الكرة واضغط مطولًا على KICK لرفعها أعلى","انتقل إلى أقرب زميل واركض نحو الكرة","سجّل بضربة رأس أو بانزلاقة!","10 ركنيات في كل مباراة، كم هدفًا ستسجل؟"]}
+ "ja-JP": {
+  "base": "ja",
+  "title": "コーナーキック：ヘディングで決める3Dサッカー",
+  "cap": [
+   "コーナーキックに特化した3Dサッカーゲーム",
+   "落下地点を選び、長押しでボールの高さを決める",
+   "落下地点に一番近い味方に切り替えて走り込む",
+   "ヘディングかスライディングでゴール！",
+   "1試合10本のコーナー、何点取れる？"
+  ]
+ },
+ "en-US": {
+  "base": "en",
+  "title": "Corner Kick: 3D Soccer Header",
+  "cap": [
+   "A 3D soccer game all about corner kicks",
+   "Pick the landing spot, hold KICK to set the height",
+   "Switch to the nearest teammate and run onto the ball",
+   "Head it in or slide it home!",
+   "10 corners per game — how many can you score?"
+  ]
+ },
+ "es-419": {
+  "base": "en",
+  "title": "Tiro de esquina: Cabezazo 3D",
+  "cap": [
+   "Un juego de fútbol 3D centrado en los tiros de esquina",
+   "Elige dónde cae el balón y mantén PATEAR para darle altura",
+   "Cambia al compañero más cercano y corre hacia el balón",
+   "¡Remata de cabeza o barriéndote para marcar!",
+   "10 tiros de esquina por partido: ¿cuántos goles harás?"
+  ]
+ },
+ "pt-BR": {
+  "base": "en",
+  "title": "Escanteio: Cabeçada em 3D",
+  "cap": [
+   "Um jogo de futebol 3D focado em escanteios",
+   "Escolha onde a bola cai e segure CHUTAR para subir mais",
+   "Troque para o colega mais próximo e corra até a bola",
+   "Cabeceie ou dê um carrinho para marcar!",
+   "10 escanteios por partida: quantos gols você faz?"
+  ]
+ },
+ "de-DE": {
+  "base": "en",
+  "title": "Eckball: 3D-Kopfball-Fußball",
+  "cap": [
+   "Ein 3D-Fußballspiel rund um Eckbälle",
+   "Landepunkt wählen, SCHUSS halten für mehr Höhe",
+   "Wechsle zum nächsten Mitspieler und lauf in den Ball",
+   "Per Kopf oder Grätsche ins Tor!",
+   "10 Ecken pro Spiel – wie viele Tore schaffst du?"
+  ]
+ },
+ "fr-FR": {
+  "base": "en",
+  "title": "Corner : tête décisive en 3D",
+  "cap": [
+   "Un jeu de football en 3D consacré aux corners",
+   "Choisis le point de chute, maintiens TIRER pour la hauteur",
+   "Passe au coéquipier le plus proche et fonce sur le ballon",
+   "Marque de la tête ou en taclant !",
+   "10 corners par match : combien de buts marqueras-tu ?"
+  ]
+ },
+ "it-IT": {
+  "base": "en",
+  "title": "Calcio d'angolo: Gol di testa",
+  "cap": [
+   "Un gioco di calcio 3D tutto sui calci d'angolo",
+   "Scegli dove cade la palla, tieni premuto CALCIA per alzarla",
+   "Passa al compagno più vicino e corri sulla palla",
+   "Segna di testa o in scivolata!",
+   "10 calci d'angolo a partita: quanti gol farai?"
+  ]
+ },
+ "ko-KR": {
+  "base": "en",
+  "title": "코너킥: 헤딩으로 끝내는 3D 축구",
+  "cap": [
+   "코너킥에 집중한 3D 축구 게임",
+   "낙하 지점을 고르고 킥을 길게 눌러 높이 조절",
+   "가장 가까운 동료로 바꿔 공을 향해 달려라",
+   "헤딩이나 슬라이딩으로 골!",
+   "한 경기 코너킥 10번, 몇 골 넣을 수 있을까?"
+  ]
+ },
+ "zh-TW": {
+  "base": "en",
+  "title": "角球：頭槌破門的3D足球",
+  "cap": [
+   "專注於角球的3D足球遊戲",
+   "選擇落點，長按「踢球」決定球的高度",
+   "切換到最近的隊友，衝向來球",
+   "頭槌或鏟射破門！",
+   "每場10次角球，你能進幾球？"
+  ]
+ },
+ "id": {
+  "base": "en",
+  "title": "Tendangan Sudut: Sundulan 3D",
+  "cap": [
+   "Game sepak bola 3D khusus tendangan sudut",
+   "Pilih titik jatuh bola, tahan TENDANG untuk mengatur tinggi",
+   "Pindah ke rekan terdekat dan sambut bolanya",
+   "Sundul atau sliding untuk mencetak gol!",
+   "10 tendangan sudut per laga, berapa gol yang kamu cetak?"
+  ]
+ },
+ "ru-RU": {
+  "base": "en",
+  "title": "Угловой: Удар головой 3D",
+  "cap": [
+   "3D-футбол, посвящённый угловым",
+   "Выбери точку падения и держи УДАР — мяч полетит выше",
+   "Переключись на ближайшего партнёра и беги к мячу",
+   "Забей головой или в подкате!",
+   "10 угловых за игру — сколько голов забьёшь?"
+  ]
+ },
+ "vi": {
+  "base": "en",
+  "title": "Phạt Góc: Đánh Đầu 3D",
+  "cap": [
+   "Game bóng đá 3D dành riêng cho phạt góc",
+   "Chọn điểm rơi, giữ SÚT để bóng bay cao hơn",
+   "Chuyển sang đồng đội gần nhất và lao vào đón bóng",
+   "Đánh đầu hoặc xoạc bóng ghi bàn!",
+   "10 quả phạt góc mỗi trận, bạn ghi được bao nhiêu bàn?"
+  ]
+ },
+ "tr-TR": {
+  "base": "en",
+  "title": "Korner: 3D Kafa Golü",
+  "cap": [
+   "Tamamen kornerlere odaklı bir 3D futbol oyunu",
+   "Topun düşeceği yeri seç, VUR'a basılı tutup yükselt",
+   "En yakın takım arkadaşına geç ve topa koş",
+   "Kafayla ya da kayarak golü at!",
+   "Maç başına 10 korner: kaç gol atabilirsin?"
+  ]
+ },
+ "th": {
+  "base": "en",
+  "title": "เตะมุม: โหม่งประตู 3D",
+  "cap": [
+   "เกมฟุตบอล 3D ที่เน้นลูกเตะมุมโดยเฉพาะ",
+   "เลือกจุดตกของบอล กด \"เตะ\" ค้างไว้เพื่อเพิ่มความสูง",
+   "สลับไปยังเพื่อนร่วมทีมที่ใกล้ที่สุดแล้ววิ่งเข้าหาบอล",
+   "โหม่งหรือสไลด์ยิงเข้าประตู!",
+   "เตะมุม 10 ครั้งต่อเกม คุณจะยิงได้กี่ประตู?"
+  ]
+ },
+ "ar": {
+  "base": "en",
+  "title": "ركنية: ضربة رأس ثلاثية الأبعاد",
+  "cap": [
+   "لعبة كرة قدم ثلاثية الأبعاد مخصصة للركنيات",
+   "اختر مكان سقوط الكرة واضغط مطولًا على «اركل» لرفعها أعلى",
+   "انتقل إلى أقرب زميل واركض نحو الكرة",
+   "سجّل بضربة رأس أو بانزلاقة!",
+   "10 ركنيات في كل مباراة، كم هدفًا ستسجل؟"
+  ]
+ }
 }

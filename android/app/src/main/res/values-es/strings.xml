@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- アプリ名(ホーム画面の短い名前) -->
+    <string name="app_name">Córner</string>
+    <string name="title_activity_main">Córner</string>
+</resources>
