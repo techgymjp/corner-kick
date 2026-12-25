@@ -96,7 +96,7 @@
   'share.copied': 'Copiado! Cole nas suas redes sociais',
   'share.copyFail': 'Não foi possível copiar. Use o botão do X ou LINE',
   'share.perfect': ' PERFEITO!',
-  'share.text': '⚽Fiz {c}/{t} gols de escanteio no Escanteio!{p}\nTítulo: {r}  SCORE {s} ({nav})\n{h} cabeceios, melhor sequência {m}\n#Escanteio #Futebol #ClaudeCode',
+  'share.text': '⚽Fiz {c}/{t} gols de escanteio no Escanteio!{p}\nTítulo: {r}  SCORE {s} ({nav})\n{h} cabeceios, melhor sequência {m}\n#Escanteio #Futebol #ClaudeCode #techgym',
   'card.head': 'ESCANTEIO ({nav})',
   'card.goals': '{c}/{t} gols',
   'card.rank': 'Título: {r}',

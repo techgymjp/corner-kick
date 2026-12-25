@@ -96,7 +96,7 @@
   'share.copied': 'Đã sao chép! Dán lên mạng xã hội nhé',
   'share.copyFail': 'Không sao chép được. Hãy dùng nút X hoặc LINE',
   'share.perfect': ' HOÀN HẢO!',
-  'share.text': '⚽Mình ghi {c}/{t} bàn từ phạt góc trong Phạt Góc!{p}\nDanh hiệu: {r}  ĐIỂM {s} ({nav})\n{h} lần đánh đầu, chuỗi dài nhất {m}\n#PhatGoc #BongDa #ClaudeCode',
+  'share.text': '⚽Mình ghi {c}/{t} bàn từ phạt góc trong Phạt Góc!{p}\nDanh hiệu: {r}  ĐIỂM {s} ({nav})\n{h} lần đánh đầu, chuỗi dài nhất {m}\n#PhatGoc #BongDa #ClaudeCode #techgym',
   'card.head': 'PHẠT GÓC ({nav})',
   'card.goals': '{c}/{t} bàn',
   'card.rank': 'Danh hiệu: {r}',

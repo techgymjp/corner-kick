@@ -96,7 +96,7 @@
   'share.copied': 'Tersalin! Tempel di media sosialmu',
   'share.copyFail': 'Gagal menyalin. Gunakan tombol X atau LINE',
   'share.perfect': ' SEMPURNA!',
-  'share.text': '⚽Aku cetak {c}/{t} gol dari sepak pojok di Tendangan Sudut!{p}\nGelar: {r}  SKOR {s} ({nav})\n{h} sundulan, beruntun terbaik {m}\n#TendanganSudut #SepakBola #ClaudeCode',
+  'share.text': '⚽Aku cetak {c}/{t} gol dari sepak pojok di Tendangan Sudut!{p}\nGelar: {r}  SKOR {s} ({nav})\n{h} sundulan, beruntun terbaik {m}\n#TendanganSudut #SepakBola #ClaudeCode #techgym',
   'card.head': 'TENDANGAN SUDUT ({nav})',
   'card.goals': '{c}/{t} gol',
   'card.rank': 'Gelar: {r}',

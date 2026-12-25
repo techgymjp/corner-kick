@@ -7,7 +7,8 @@
 techgymjp/jackal(ジャッカル)と同じ作りです。
 
 `index.html` をブラウザで開くだけで遊べます(Web 版はビルド不要)。Android アプリ版と iOS アプリ版もあります(下記)。3D描画に同梱の three.js(`vendor/three.min.js`, MIT License)を使っています。
-GitHub Pages などの静的ホスティングにそのまま置けます。
+Web 版は GitHub Pages で公開します: https://techgymjp.github.io/corner-kick/ (`.github/workflows/pages.yml` が `npm run build` の `www/` を公開)。
+以前の Vercel(https://corner-kick-orcin.vercel.app)も、Google Play・AdMob に登録済みの URL のために残しています。
 
 ## 1 本の流れ
 
@@ -56,7 +57,7 @@ Web 版だけ、タイトル画面と「あそびかた」に Android アプリ�
 - コーナーから直接ゴール(オリンピコ)は +1500
 - 3 連続ゴールごとに花火を追加
 - ベスト記録はブラウザに保存されます。結果画面から X・LINE・コピー・成績画像つきでシェアできます。
-  シェア文には紹介記事 https://techgym.jp/column/claude-code-game-corner-kick/ が入ります
+  シェア文には Web 版の URL https://techgymjp.github.io/corner-kick/ とハッシュタグ #techgym が入ります
 
 ## 音と演出
 

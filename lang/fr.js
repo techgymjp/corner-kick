@@ -96,7 +96,7 @@
   'share.copied': 'Copié ! Colle-le sur tes réseaux sociaux',
   'share.copyFail': 'Copie impossible. Utilise le bouton X ou LINE',
   'share.perfect': ' PARFAIT !',
-  'share.text': '⚽J’ai marqué {c}/{t} sur corner dans Corner !{p}\nRang : {r}  SCORE {s} ({nav})\n{h} têtes, meilleure série {m}\n#Corner #Foot #ClaudeCode',
+  'share.text': '⚽J’ai marqué {c}/{t} sur corner dans Corner !{p}\nRang : {r}  SCORE {s} ({nav})\n{h} têtes, meilleure série {m}\n#Corner #Foot #ClaudeCode #techgym',
   'card.head': 'CORNER ({nav})',
   'card.goals': '{c}/{t} buts',
   'card.rank': 'Rang : {r}',

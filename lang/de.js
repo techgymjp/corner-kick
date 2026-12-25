@@ -96,7 +96,7 @@
   'share.copied': 'Kopiert! Jetzt in Social Media einfügen',
   'share.copyFail': 'Kopieren fehlgeschlagen. Bitte X- oder LINE-Button nutzen',
   'share.perfect': ' PERFEKT!',
-  'share.text': '⚽{c}/{t} Ecken verwandelt bei Eckball!{p}\nRang: {r}  PUNKTE {s} ({nav})\n{h} Kopfbälle, beste Serie {m}\n#Eckball #Fußball #ClaudeCode',
+  'share.text': '⚽{c}/{t} Ecken verwandelt bei Eckball!{p}\nRang: {r}  PUNKTE {s} ({nav})\n{h} Kopfbälle, beste Serie {m}\n#Eckball #Fußball #ClaudeCode #techgym',
   'card.head': 'ECKBALL ({nav})',
   'card.goals': '{c}/{t} Tore',
   'card.rank': 'Rang: {r}',

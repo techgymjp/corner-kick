@@ -96,7 +96,7 @@
   'share.copied': '已複製成績！請貼到社群平台',
   'share.copyFail': '無法複製，請使用 X・LINE 按鈕',
   'share.perfect': '【完美！】',
-  'share.text': '⚽我在《角球》踢進 {c}/{t} 球！{p}\n稱號：{r}  SCORE {s}（{nav}）\n頭槌 {h} 球・最多連進 {m} 球\n#角球 #足球 #ClaudeCode',
+  'share.text': '⚽我在《角球》踢進 {c}/{t} 球！{p}\n稱號：{r}  SCORE {s}（{nav}）\n頭槌 {h} 球・最多連進 {m} 球\n#角球 #足球 #ClaudeCode #techgym',
   'card.head': '角球（{nav}）',
   'card.goals': '{c}/{t} 球',
   'card.rank': '稱號：{r}',

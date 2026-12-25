@@ -1599,7 +1599,7 @@
 
   // ---------- シェア(結果画面) ----------
   // 対応端末では成績画像つきで共有シートを開き、だめなら X・LINE・コピーで共有する
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-corner-kick/'; // 紹介記事
+  const SHARE_URL = 'https://techgymjp.github.io/corner-kick/'; // Web 版(GitHub Pages)
   const shareEl = document.getElementById('share');
   const $id = (id) => document.getElementById(id);
   const navLabel = () => t(state.navUsed ? 'nav.on' : 'nav.off') + (state.redoUsed ? t(state.redoUsed === 1 ? 'nav.redo1' : 'nav.redo', { n: state.redoUsed }) : '');

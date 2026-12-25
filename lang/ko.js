@@ -96,7 +96,7 @@
   'share.copied': '결과를 복사했습니다! SNS에 붙여 넣어 주세요',
   'share.copyFail': '복사하지 못했습니다. X·LINE 버튼을 이용해 주세요',
   'share.perfect': ' [퍼펙트!]',
-  'share.text': '⚽코너킥에서 {c}/{t}골!{p}\n칭호: {r}  SCORE {s} ({nav})\n헤딩 {h}골 · 최다 {m}연속 골\n#코너킥 #축구 #ClaudeCode',
+  'share.text': '⚽코너킥에서 {c}/{t}골!{p}\n칭호: {r}  SCORE {s} ({nav})\n헤딩 {h}골 · 최다 {m}연속 골\n#코너킥 #축구 #ClaudeCode #techgym',
   'card.head': '코너킥 ({nav})',
   'card.goals': '{c}/{t}골',
   'card.rank': '칭호: {r}',

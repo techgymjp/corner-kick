@@ -96,7 +96,7 @@
   'share.copied': 'Kopyalandı! Sosyal medyaya yapıştır',
   'share.copyFail': 'Kopyalanamadı. Lütfen X veya LINE düğmesini kullan',
   'share.perfect': ' KUSURSUZ!',
-  'share.text': '⚽Korner oyununda kornerlerden {c}/{t} gol attım!{p}\nUnvan: {r}  SKOR {s} ({nav})\n{h} kafa golü, en uzun seri {m}\n#Korner #Futbol #ClaudeCode',
+  'share.text': '⚽Korner oyununda kornerlerden {c}/{t} gol attım!{p}\nUnvan: {r}  SKOR {s} ({nav})\n{h} kafa golü, en uzun seri {m}\n#Korner #Futbol #ClaudeCode #techgym',
   'card.head': 'KORNER ({nav})',
   'card.goals': '{c}/{t} gol',
   'card.rank': 'Unvan: {r}',

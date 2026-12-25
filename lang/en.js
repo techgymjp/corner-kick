@@ -96,7 +96,7 @@
   'share.copied': 'Copied! Paste it into your social media',
   'share.copyFail': 'Could not copy. Please use the X or LINE button',
   'share.perfect': ' PERFECT!',
-  'share.text': '⚽I scored {c}/{t} from corners in Corner Kick!{p}\nRank: {r}  SCORE {s} ({nav})\n{h} headers, best streak {m}\n#CornerKick #Football #ClaudeCode',
+  'share.text': '⚽I scored {c}/{t} from corners in Corner Kick!{p}\nRank: {r}  SCORE {s} ({nav})\n{h} headers, best streak {m}\n#CornerKick #Football #ClaudeCode #techgym',
   'card.head': 'CORNER KICK ({nav})',
   'card.goals': '{c}/{t} goals',
   'card.rank': 'Rank: {r}',

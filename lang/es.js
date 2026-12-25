@@ -96,7 +96,7 @@
   'share.copied': '¡Copiado! Pégalo en tus redes sociales',
   'share.copyFail': 'No se pudo copiar. Usa el botón de X o LINE',
   'share.perfect': ' ¡PERFECTO!',
-  'share.text': '⚽¡Metí {c}/{t} goles de córner en Tiro de esquina!{p}\nRango: {r}  SCORE {s} ({nav})\n{h} cabezazos, mejor racha {m}\n#TiroDeEsquina #Fútbol #ClaudeCode',
+  'share.text': '⚽¡Metí {c}/{t} goles de córner en Tiro de esquina!{p}\nRango: {r}  SCORE {s} ({nav})\n{h} cabezazos, mejor racha {m}\n#TiroDeEsquina #Fútbol #ClaudeCode #techgym',
   'card.head': 'TIRO DE ESQUINA ({nav})',
   'card.goals': '{c}/{t} goles',
   'card.rank': 'Rango: {r}',

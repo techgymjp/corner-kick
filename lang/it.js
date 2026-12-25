@@ -96,7 +96,7 @@
   'share.copied': 'Copiato! Incollalo sui tuoi social',
   'share.copyFail': 'Impossibile copiare. Usa il pulsante X o LINE',
   'share.perfect': ' PERFETTO!',
-  'share.text': "⚽Ho segnato {c}/{t} da corner in Calcio d'angolo!{p}\nTitolo: {r}  SCORE {s} ({nav})\n{h} gol di testa, serie migliore {m}\n#CalcioDAngolo #Calcio #ClaudeCode",
+  'share.text': "⚽Ho segnato {c}/{t} da corner in Calcio d'angolo!{p}\nTitolo: {r}  SCORE {s} ({nav})\n{h} gol di testa, serie migliore {m}\n#CalcioDAngolo #Calcio #ClaudeCode #techgym",
   'card.head': "CALCIO D'ANGOLO ({nav})",
   'card.goals': '{c}/{t} gol',
   'card.rank': 'Titolo: {r}',

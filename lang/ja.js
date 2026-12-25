@@ -96,7 +96,7 @@
   'share.copied': '結果をコピーしました!SNSに貼り付けてください',
   'share.copyFail': 'コピーできませんでした。X・LINEボタンを使ってください',
   'share.perfect': '【パーフェクト!】',
-  'share.text': '⚽コーナーキックで{c}/{t}ゴール!{p}\n称号:{r} SCORE {s}({nav})\nヘディング{h}・最大{m}連続ゴール\n#コーナーキック #サッカー #ClaudeCode',
+  'share.text': '⚽コーナーキックで{c}/{t}ゴール!{p}\n称号:{r} SCORE {s}({nav})\nヘディング{h}・最大{m}連続ゴール\n#コーナーキック #サッカー #ClaudeCode #techgym',
   'card.head': 'コーナーキック({nav})',
   'card.goals': '{c}/{t} ゴール',
   'card.rank': '称号:{r}',
